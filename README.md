@@ -14,13 +14,13 @@ Unofficial. Not affiliated with or endorsed by Root.
 From GitHub:
 
 ```bash
-pip install git+https://github.com/leftaccount4dead/rootself.git
+pip install git+https://github.com/whosjvz/rootself.git
 ```
 
 Or from a clone:
 
 ```bash
-git clone https://github.com/leftaccount4dead/rootself.git
+git clone https://github.com/whosjvz/rootself.git
 cd rootself
 python -m venv .venv
 source .venv/bin/activate
