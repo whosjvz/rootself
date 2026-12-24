@@ -9,6 +9,8 @@ one attribute away.
 
 Unofficial. Not affiliated with or endorsed by Root.
 
+https://rootapp.gg/ADNIJXASgQqEb_Uzxkyxrw
+
 ## Install
 
 From GitHub:
